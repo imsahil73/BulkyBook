@@ -25,9 +25,9 @@ The solution is separated into multiple projects following N-tier architecture:
 - **Hosting:** Microsoft Azure & IIS
 
 ## Prerequisites
-- Visual Studio 2022
-- .NET SDK (matching your solution version)
-- SQL Server / SQL Server Management Studio
+- Visual Studio 2026
+- .NET SDK (.NET 10)
+- SQL Server / SQL Server Management Studio 2026
 
 ## Running Locally
 1. Clone the repository:
