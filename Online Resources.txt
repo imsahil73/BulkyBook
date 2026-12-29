@@ -1,0 +1,10 @@
+BootStrap Icons:- https://icons.getbootstrap.com/
+Toastr Message:- https://codeseven.github.io/toastr/
+Tables and it's structure:- https://datatables.net/
+Rich Text Editor:- https://quilljs.com/docs/quickstart
+MailJet:- https://www.mailjet.com
+Chart.js:- https://www.chartjs.org/
+Stripe Documentation:- ng=dotnet&architecture-style=resources
+
+
+admin1@gmail.com
